@@ -1,0 +1,25 @@
+{
+  "name": "isaia/teste-bdd",
+  "description": "Exemplo simples de BDD em PHP com mocking usando PHPSpec",
+  "type": "project",
+  "require": {},
+  "require-dev": {
+    "phpspec/phpspec": "^7.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "spec\\App\\": "spec/"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/phpspec run --format=pretty"
+  }
+}
+
+
+
